@@ -51,7 +51,7 @@ export const site = {
   seo: {
     titulo: "Fisioterapia em Porto Velho | MA Fisioterapia & Saúde",
     descricao:
-      "Fisioterapia ortopédica e esportiva na Olaria, em Porto Velho. Avaliação completa e plano individualizado para coluna, joelho, ombro e pós-operatório.",
+      "Fisioterapia ortopédica e esportiva no Olaria, em Porto Velho. Avaliação completa e plano individualizado para coluna, joelho, ombro e pós-operatório.",
     imagem: "/fotos/og.jpg", // 1200x630
   },
 
@@ -80,7 +80,7 @@ export const site = {
     texto:
       "Avaliação completa, plano individualizado e evolução acompanhada de perto. Para você voltar a treinar, trabalhar e dormir sem dor.",
     cta: "Agendar avaliação",
-    apoio: "Atendimento particular na Olaria, em Porto Velho",
+    apoio: "Atendimento particular no Olaria, em Porto Velho",
     foto: { src: "/fotos/equipe-preto.jpg", alt: "Equipe de fisioterapeutas da MA Fisioterapia & Saúde", largura: 1600, altura: 1028 },
   },
 
@@ -105,8 +105,8 @@ export const site = {
   },
 
   metodo: {
-    titulo: "Aqui não é fazer umas sessões. É método.",
-    texto: "A dor é só o alarme. Nosso trabalho é encontrar o que está por trás dela e resolver.",
+    titulo: "Resultado não é sorte. É método.",
+    texto: "Nada de improviso nem de protocolo pronto. A dor é só o alarme: nosso trabalho é encontrar o que está por trás dela e resolver.",
     passos: [
       {
         titulo: "Avaliação detalhada",
@@ -149,18 +149,19 @@ export const site = {
   recursos: {
     titulo: "Recursos que entram no seu tratamento",
     texto: "A técnica é escolhida a partir da avaliação, nunca o contrário.",
+    // Imagens provisórias de banco (Unsplash) até chegarem as fotos reais da clínica.
+    aviso: "Imagens ilustrativas.",
     itens: [
-      "Terapia manual",
-      "Liberação miofascial",
-      "Dry needling (agulhamento seco)",
-      "Eletroacupuntura",
-      "Laserterapia",
-      "Recovery",
-      "Baropodometria",
-      "Exercício terapêutico",
-      "Prevenção de lesões",
+      { titulo: "Terapia manual", texto: "Técnicas com as mãos para devolver mobilidade às articulações e aliviar a dor.", foto: "https://images.unsplash.com/photo-1649751361457-01d3a696c7e6" },
+      { titulo: "Liberação miofascial", texto: "Solta as tensões de músculos e fáscias que limitam o movimento.", foto: "https://images.unsplash.com/photo-1617952986600-802f965dcdbc" },
+      { titulo: "Dry needling", texto: "Agulhas finas nos pontos de tensão muscular para reduzir dor e rigidez.", foto: "https://images.unsplash.com/photo-1598555763574-dca77e10427e" },
+      { titulo: "Eletroacupuntura", texto: "Agulhas com um estímulo elétrico leve para ajudar no controle da dor.", foto: "https://images.unsplash.com/photo-1745327883389-17150e99dcf7" },
+      { titulo: "Laserterapia", texto: "Luz de baixa intensidade que auxilia a recuperação dos tecidos.", foto: "https://images.unsplash.com/photo-1700760934166-4c766d708139" },
+      { titulo: "Recovery", texto: "Recuperação planejada entre os treinos para reduzir a fadiga acumulada.", foto: "https://images.unsplash.com/photo-1598979073157-69186ee3338b" },
+      { titulo: "Baropodometria", texto: "Mapa de pressão da pisada para entender como o seu pé distribui a carga.", foto: "https://images.unsplash.com/photo-1496863675676-fd9377f087ba" },
+      { titulo: "Exercício terapêutico", texto: "Fortalecimento e controle de movimento prescritos para o seu caso.", foto: "https://images.unsplash.com/photo-1645005513713-9e2b92a687d3" },
+      { titulo: "Prevenção de lesões", texto: "Preparar o corpo para a carga do esporte antes que a dor apareça.", foto: "https://images.unsplash.com/photo-1609113160023-4e31f3765fd7" },
     ],
-    foto: { src: "/fotos/liberacao-miofascial.jpg", alt: "Sessão de ventosaterapia nas costas de um paciente", largura: 720, altura: 1280 },
   },
 
   avaliacoes: {
@@ -201,21 +202,13 @@ export const site = {
     texto:
       "Fisioterapeutas liderados por Magno Araújo, com formação contínua em terapia manual e fisioterapia esportiva. Atendemos do infantil ao idoso, passando por quem vive do esporte.",
     assinatura: "É como chamamos o nosso jeito de trabalhar: ciência, avaliação e acompanhamento de perto, do primeiro dia até a alta.",
-    foto: { src: "/fotos/equipe-sentados.jpg", alt: "Equipe da MA Fisioterapia & Saúde reunida", largura: 1067, altura: 1600 },
-    fotoSecundaria: { src: "/fotos/avaliacao-ombro.jpg", alt: "Fisioterapeutas da equipe em teste de ombro", largura: 1067, altura: 1600 },
-  },
-
-  galeria: {
-    titulo: "Um lugar feito para movimento",
-    texto: "Sala de exercícios, murais coloridos e espaço de sobra para você treinar a recuperação.",
     fotos: [
-      { src: "/fotos/hero-nova.jpg", alt: "Equipe em frente à fachada amarela da clínica", largura: 1600, altura: 1200 },
-      { src: "/fotos/50-mais.jpg", alt: "Pacientes treinando na sala de exercícios com murais coloridos", largura: 1280, altura: 720 },
-      { src: "/fotos/cliente.jpg", alt: "Paciente fazendo exercício com acompanhamento do fisioterapeuta", largura: 642, altura: 480 },
-      { src: "/fotos/galeria-nova.jpg", alt: "Equipe na sala de exercícios da clínica", largura: 1600, altura: 1200 },
-      { src: "/fotos/equipe-cliente2.jpg", alt: "Equipe reunida com pacientes", largura: 1280, altura: 720 },
-      { src: "/fotos/equipe-fachada.jpg", alt: "Equipe na entrada da clínica", largura: 960, altura: 1280 },
+      { src: "/fotos/equipe-sentados.jpg", alt: "Equipe da MA Fisioterapia & Saúde reunida", largura: 1067, altura: 1600 },
+      { src: "/fotos/equipe-avaliacao-costas.jpg", alt: "Fisioterapeuta avaliando a coluna de um colega da equipe", largura: 1067, altura: 1600 },
+      { src: "/fotos/avaliacao-ombro.jpg", alt: "Fisioterapeutas da equipe em teste de ombro", largura: 1067, altura: 1600 },
+      { src: "/fotos/equipe-descontraida.jpg", alt: "Equipe em momento descontraído durante o ensaio", largura: 1067, altura: 1600 },
     ] satisfies Foto[],
+    fotoLarga: { src: "/fotos/equipe-branco.jpg", alt: "Equipe da clínica com uniforme branco", largura: 1600, altura: 1066 },
   },
 
   duvidas: {

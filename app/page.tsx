@@ -42,7 +42,7 @@ function Cta({ local, children, variante = "amarelo" }: { local: string; childre
 }
 
 export default function Home() {
-  const { hero, dores, metodo, recursos, avaliacoes, equipe, galeria, duvidas, final, textos } = site;
+  const { hero, dores, metodo, recursos, avaliacoes, equipe, duvidas, final, textos } = site;
   return (
     <>
       <header className="topo">
@@ -191,19 +191,25 @@ export default function Home() {
         </section>
 
         {/* Recursos */}
-        <section className="secao secao-amarela recursos">
-          <div className="recursos-texto">
+        <section className="secao secao-amarela">
+          <div className="cabeca">
             <h2>{recursos.titulo}</h2>
             <p>{recursos.texto}</p>
-            <ul className="chips">
-              {recursos.itens.map((r) => (
-                <li key={r}>{r}</li>
-              ))}
-            </ul>
           </div>
-          <div className="recursos-foto">
-            <Image src={recursos.foto.src} alt={recursos.foto.alt} width={recursos.foto.largura} height={recursos.foto.altura} sizes="(max-width: 860px) 100vw, 35vw" />
-          </div>
+          <ul className="recursos">
+            {recursos.itens.map((r) => (
+              <li key={r.titulo} className="recurso">
+                <div className="recurso-foto">
+                  <Image src={`${r.foto}?auto=format&fit=crop&w=900&q=70`} alt="" fill sizes="(max-width: 560px) 80vw, (max-width: 960px) 45vw, 30vw" />
+                </div>
+                <div className="recurso-texto">
+                  <h3>{r.titulo}</h3>
+                  <p>{r.texto}</p>
+                </div>
+              </li>
+            ))}
+          </ul>
+          <p className="recursos-aviso">{recursos.aviso}</p>
         </section>
 
         {/* Avaliações */}
@@ -238,40 +244,32 @@ export default function Home() {
         <div className="mural" aria-hidden="true" />
 
         {/* Equipe */}
-        <section id="equipe" className="secao secao-clara equipe">
-          <div className="equipe-fotos">
-            <Image src={equipe.foto.src} alt={equipe.foto.alt} width={equipe.foto.largura} height={equipe.foto.altura} sizes="(max-width: 860px) 70vw, 30vw" className="equipe-foto-1" />
-            <Image
-              src={equipe.fotoSecundaria.src}
-              alt={equipe.fotoSecundaria.alt}
-              width={equipe.fotoSecundaria.largura}
-              height={equipe.fotoSecundaria.altura}
-              sizes="(max-width: 860px) 50vw, 22vw"
-              className="equipe-foto-2"
-            />
+        <section id="equipe" className="secao secao-clara">
+          <div className="equipe">
+            <div className="equipe-texto">
+              <h2>{equipe.titulo}</h2>
+              <p>{equipe.texto}</p>
+              <p className="assinatura">
+                <strong>{site.marcaAssinatura}.</strong> {equipe.assinatura}
+              </p>
+              <Cta local="equipe" variante="preto">
+                {hero.cta}
+              </Cta>
+            </div>
+            <div className="equipe-larga">
+              <Image
+                src={equipe.fotoLarga.src}
+                alt={equipe.fotoLarga.alt}
+                width={equipe.fotoLarga.largura}
+                height={equipe.fotoLarga.altura}
+                sizes="(max-width: 860px) 100vw, 50vw"
+              />
+            </div>
           </div>
-          <div className="equipe-texto">
-            <h2>{equipe.titulo}</h2>
-            <p>{equipe.texto}</p>
-            <p className="assinatura">
-              <strong>{site.marcaAssinatura}.</strong> {equipe.assinatura}
-            </p>
-            <Cta local="equipe" variante="preto">
-              {hero.cta}
-            </Cta>
-          </div>
-        </section>
-
-        {/* Galeria */}
-        <section className="secao secao-escura">
-          <div className="cabeca">
-            <h2>{galeria.titulo}</h2>
-            <p>{galeria.texto}</p>
-          </div>
-          <ul className="galeria">
-            {galeria.fotos.map((f, i) => (
-              <li key={f.src} className={`galeria-item g-${i}`}>
-                <Image src={f.src} alt={f.alt} width={f.largura} height={f.altura} sizes="(max-width: 860px) 50vw, 33vw" />
+          <ul className="equipe-fotos">
+            {equipe.fotos.map((f) => (
+              <li key={f.src}>
+                <Image src={f.src} alt={f.alt} width={f.largura} height={f.altura} sizes="(max-width: 700px) 60vw, 25vw" />
               </li>
             ))}
           </ul>
