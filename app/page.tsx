@@ -64,6 +64,7 @@ export default function Home() {
             numero={contato.whatsapp}
             mensagem={contato.mensagem}
             className="topo-cta"
+            rotulo={`${hero.cta} pelo WhatsApp`}
           >
             <IconeWhatsApp />
             <span>{hero.cta}</span>
@@ -99,6 +100,7 @@ export default function Home() {
                 height={hero.foto.altura}
                 sizes="(max-width: 860px) 100vw, 55vw"
                 preload
+                fetchPriority="high"
                 quality={78}
               />
             </div>
