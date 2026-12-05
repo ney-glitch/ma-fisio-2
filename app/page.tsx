@@ -200,7 +200,7 @@ export default function Home() {
             {recursos.itens.map((r) => (
               <li key={r.titulo} className="recurso">
                 <div className="recurso-foto">
-                  <Image src={`${r.foto}?auto=format&fit=crop&w=900&q=70`} alt="" fill sizes="(max-width: 560px) 80vw, (max-width: 960px) 45vw, 30vw" />
+                  <Image src={`${r.foto}?auto=format&fit=crop&w=1200&q=75`} alt="" fill sizes="(max-width: 560px) 80vw, (max-width: 960px) 45vw, 30vw" />
                 </div>
                 <div className="recurso-texto">
                   <h3>{r.titulo}</h3>
