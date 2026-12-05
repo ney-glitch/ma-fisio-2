@@ -250,7 +250,7 @@ export const site = {
   },
 
   rastreamento: {
-    gtmId: process.env.NEXT_PUBLIC_GTM_ID ?? "", // definir na Vercel ao ir para produção (site antigo usa GTM-KLFVKR7D)
+    gtmId: process.env.NEXT_PUBLIC_GTM_ID ?? "GTM-KLFVKR7D", // contêiner do domínio (Ads Contato, GA4 G-QX964CE9RG e pixel Meta entram no GTM)
     supabaseUrl: "https://anxsufrmcomoxhiuyhml.supabase.co",
     supabaseChavePublica: "sb_publishable_pdqPU9VB0dRCgU-_kMPAhA_zp1uR5Az",
   },

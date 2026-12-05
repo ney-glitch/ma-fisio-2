@@ -22,6 +22,6 @@ O passo a passo completo está em `docs/PROTOCOLO.md`.
 - Cliente: MA Fisioterapia Esportiva & Saúde (Magno Araújo), Porto Velho/RO
 - Briefing: sem linha em `public.site_briefings` (contexto tirado das campanhas Meta/Google, Instagram, Google Meu Negócio e da LP antiga `ney-glitch/ma-fisioterapia-lp`)
 - Site em `public.sites`: slug `ma-fisioterapia`
-- GTM: a definir (site antigo usa GTM-KLFVKR7D) · Google Ads: 2276946666 · Meta CA: 1855029424976079
+- GTM: GTM-KLFVKR7D (mesmo contêiner do domínio, atualizado para os eventos do kit) · GA4: G-QX964CE9RG (propriedade 538646445) · Google Ads: 2276946666 · Meta CA: 1855029424976079
 - Identidade: amarelo #FFCA01 e preto da logo; Oswald (títulos) e Manrope (texto); faixa "mural" com as cores das pinturas da clínica.
 - Fotos: equipe em estúdio (pasta UC/sites/ma-fisio-2) e fotos reais da clínica da LP antiga. Não usar a LP antiga como referência visual.
